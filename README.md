@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banne-neon.svg" alt="Shreyash Ghatekar - terminal banner" width="100%"/>
+  <img src="./banner-neon.svg" alt="Shreyash Ghatekar - terminal banner" width="100%"/>
 </p>
 
 <p align="center">
